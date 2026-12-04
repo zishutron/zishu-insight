@@ -5,8 +5,16 @@
     <link>https://zishu-insight.zishuai.cloud/</link>
     <description>The official publishing platform of ZISHU TRON. Product announcements, engineering deep dives, and company updates.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:50:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:01:22 GMT</lastBuildDate>
     <atom:link href="https://zishu-insight.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZishuChat: A Fast, Friendly Messenger Built for Everyday Conversations</title>
+      <link>https://zishu-insight.zishuai.cloud/articles/zishuchat-a-fast-friendly-messenger-built-for-everyday-conversations/</link>
+      <guid isPermaLink="true">https://zishu-insight.zishuai.cloud/articles/zishuchat-a-fast-friendly-messenger-built-for-everyday-conversations/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:51:55 GMT</pubDate>
+      <description>ZishuChat is a free Android messenger from ZishuTron that puts fast, simple conversations first. It brings chats, groups, voice and video calls, and deep personalization into one clean app, without the clutter that has crept into many messengers.</description>
+      <category>Product</category>
+    </item>
     <item>
       <title>UptoZishu: the Android app store for indie developers (website and native app)</title>
       <link>https://zishu-insight.zishuai.cloud/articles/uptozishu-the-android-app-store-for-indie-developers-website-and-native-app/</link>

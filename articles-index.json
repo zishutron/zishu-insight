@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-04T09:50:46.207Z",
-  "count": 23,
+  "generatedAt": "2026-12-04T10:01:22.761Z",
+  "count": 24,
   "articles": [
+    {
+      "id": "-P8-Sv93qfz3cZkGS4D6",
+      "slug": "zishuchat-a-fast-friendly-messenger-built-for-everyday-conversations",
+      "title": "ZishuChat: A Fast, Friendly Messenger Built for Everyday Conversations",
+      "description": "ZishuChat is a free Android messenger from ZishuTron that puts fast, simple conversations first. It brings chats, groups, voice and video calls, and deep personalization into one clean app, without the clutter that has crept into many messengers.",
+      "category": "Product",
+      "tags": [
+        "Publishing",
+        "chatting",
+        "social"
+      ],
+      "coverImage": "https://i.ibb.co/Y7VBdzLK/6d503eea-6327-4ea3-9a14-9c5c7c8b1fbc.png",
+      "authorName": "Zishan",
+      "publishedAt": 1796377915610,
+      "readingTime": 3,
+      "pinned": false
+    },
     {
       "id": "-P75xpcQzHSFfa0GW7Y7",
       "slug": "uptozishu-the-android-app-store-for-indie-developers-website-and-native-app",
