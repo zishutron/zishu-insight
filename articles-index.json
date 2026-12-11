@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-11T03:01:19.447Z",
-  "count": 24,
+  "generatedAt": "2026-12-11T03:10:43.838Z",
+  "count": 25,
   "articles": [
+    {
+      "id": "-P8Y427144sWanKo3lIL",
+      "slug": "whats-new-in-zishu-os-new-features-and-improvements",
+      "title": "What's new in Zishu OS: new features and improvements",
+      "description": "Since the launch article, Zishu OS has grown from a launcher with a handful of widgets into a fuller phone experience: a Today screen you can fill with your own widgets, 30+ new borderless icon packs, a custom music player in Control Center, and a standalone Zishu Phone app. This article walks through everything new in",
+      "category": "Product",
+      "tags": [
+        "Update"
+      ],
+      "coverImage": "",
+      "authorName": "Zishan",
+      "publishedAt": 1796958597349,
+      "readingTime": 5,
+      "pinned": false
+    },
     {
       "id": "-P8-Sv93qfz3cZkGS4D6",
       "slug": "zishuchat-a-fast-friendly-messenger-built-for-everyday-conversations",

@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zishu-insight.zishuai.cloud/</loc>
-    <lastmod>2026-12-11T03:01:19.447Z</lastmod>
+    <lastmod>2026-12-11T03:10:43.839Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zishu-insight.zishuai.cloud/articles/whats-new-in-zishu-os-new-features-and-improvements/</loc>
+    <lastmod>2026-12-11T03:09:57.349Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://zishu-insight.zishuai.cloud/articles/zishuchat-a-fast-friendly-messenger-built-for-everyday-conversations/</loc>
