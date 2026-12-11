@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-11T03:31:02.483Z",
-  "count": 25,
+  "generatedAt": "2026-12-11T03:40:42.996Z",
+  "count": 26,
   "articles": [
+    {
+      "id": "-P8Y9LtdS6YyaJ0_7Cr4",
+      "slug": "zishuchat-whats-new-moments-smarter-chats-safer-subscriptions",
+      "title": "ZishuChat: what's new — Moments, smarter chats, safer subscriptions",
+      "description": "ZishuChat has grown a lot since launch: Moments, mentions, a rebuilt call screen, username changes, in-app feedback, a safer Plus subscription flow and many speed fixes. This article walks through every major change and why we made it.",
+      "category": "Product",
+      "tags": [
+        "Update"
+      ],
+      "coverImage": "",
+      "authorName": "Zishan",
+      "publishedAt": 1796959989213,
+      "readingTime": 8,
+      "pinned": false
+    },
     {
       "id": "-P8Y427144sWanKo3lIL",
       "slug": "whats-new-in-zishu-os-new-features-and-improvements",
@@ -51,7 +66,7 @@
       "authorName": "Zishan",
       "publishedAt": 1795413202534,
       "readingTime": 15,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "-P6Cpo4mrY1R0trXazXP",
