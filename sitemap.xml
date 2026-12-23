@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zishu-insight.zishuai.cloud/</loc>
-    <lastmod>2026-12-23T12:50:56.086Z</lastmod>
+    <lastmod>2026-12-23T13:01:17.257Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zishu-insight.zishuai.cloud/articles/stardust-20-a-smarter-bigger-fully-dashboard-driven-discord-bot/</loc>
+    <lastmod>2026-12-23T12:52:09.083Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://zishu-insight.zishuai.cloud/articles/zishuchat-whats-new-moments-smarter-chats-safer-subscriptions/</loc>
