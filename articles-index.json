@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-29T02:10:49.701Z",
-  "count": 27,
+  "generatedAt": "2026-12-29T02:20:49.262Z",
+  "count": 28,
   "articles": [
+    {
+      "id": "-P9zZxWeNUmYBA2lIQuD",
+      "slug": "zishu-strike-ar-turning-the-real-world-into-a-laser-tag-arena",
+      "title": "Zishu Strike AR: Turning the Real World into a Laser Tag Arena",
+      "description": "Zishu Strike AR is an Android game that turns your phone into a blaster and the room around you into the arena. Up to 10 players join over the same Wi-Fi or a hotspot, aim through the camera and battle in 3-minute matches.",
+      "category": "Product",
+      "tags": [
+        "multiplayer",
+        "virtual"
+      ],
+      "coverImage": "",
+      "authorName": "Zishan",
+      "publishedAt": 1798510466204,
+      "readingTime": 3,
+      "pinned": false
+    },
     {
       "id": "-P9XxNMPCSTR6mYYzn6D",
       "slug": "stardust-20-a-smarter-bigger-fully-dashboard-driven-discord-bot",
