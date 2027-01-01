@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2027-01-01T11:40:41.296Z",
-  "count": 28,
+  "generatedAt": "2027-01-01T11:50:40.554Z",
+  "count": 29,
   "articles": [
+    {
+      "id": "-PAG4KpQjy1OdzRT_BnE",
+      "slug": "zishu-strike-ar-v120-build-your-blaster-your-way",
+      "title": "Zishu Strike AR v12.0: Build Your Blaster, Your Way",
+      "description": "Zishu Strike AR v12.0 puts your loadout in your hands, with a full Gunsmith, new skins and effects, and a weapon wheel you arrange yourself. It is the biggest step for the game since v10.0.",
+      "category": "Update",
+      "tags": [
+        "Game"
+      ],
+      "coverImage": "",
+      "authorName": "Zishan",
+      "publishedAt": 1798804167527,
+      "readingTime": 4,
+      "pinned": false
+    },
     {
       "id": "-P9zZxWeNUmYBA2lIQuD",
       "slug": "zishu-strike-ar-turning-the-real-world-into-a-laser-tag-arena",

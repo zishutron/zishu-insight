@@ -5,8 +5,16 @@
     <link>https://zishu-insight.zishuai.cloud/</link>
     <description>The official publishing platform of ZISHU TRON. Product announcements, engineering deep dives, and company updates.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:40:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:50:40 GMT</lastBuildDate>
     <atom:link href="https://zishu-insight.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zishu Strike AR v12.0: Build Your Blaster, Your Way</title>
+      <link>https://zishu-insight.zishuai.cloud/articles/zishu-strike-ar-v120-build-your-blaster-your-way/</link>
+      <guid isPermaLink="true">https://zishu-insight.zishuai.cloud/articles/zishu-strike-ar-v120-build-your-blaster-your-way/</guid>
+      <pubDate>Fri, 01 Jan 2027 11:49:27 GMT</pubDate>
+      <description>Zishu Strike AR v12.0 puts your loadout in your hands, with a full Gunsmith, new skins and effects, and a weapon wheel you arrange yourself. It is the biggest step for the game since v10.0.</description>
+      <category>Update</category>
+    </item>
     <item>
       <title>Zishu Strike AR: Turning the Real World into a Laser Tag Arena</title>
       <link>https://zishu-insight.zishuai.cloud/articles/zishu-strike-ar-turning-the-real-world-into-a-laser-tag-arena/</link>

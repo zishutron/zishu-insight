@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zishu-insight.zishuai.cloud/</loc>
-    <lastmod>2027-01-01T11:40:41.297Z</lastmod>
+    <lastmod>2027-01-01T11:50:40.554Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zishu-insight.zishuai.cloud/articles/zishu-strike-ar-v120-build-your-blaster-your-way/</loc>
+    <lastmod>2027-01-01T11:49:27.527Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://zishu-insight.zishuai.cloud/articles/zishu-strike-ar-turning-the-real-world-into-a-laser-tag-arena/</loc>
